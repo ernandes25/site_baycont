@@ -47,7 +47,7 @@ const Footer = () => (
       <div className="container rodape-base-linha">
         <p>© {new Date().getFullYear()} Baycont - Contabilidade Digital e Assessoria Empresarial. Todos os direitos reservados.</p>
         <p className="rodape-autor">
-          Desenvolvido por <strong>Baysoftware</strong>
+          Desenvolvido por <a href="https://baysoftware.com.br" target="_blank" rel="noopener noreferrer"><strong>Bay Software</strong></a>
         </p>
       </div>
     </div>

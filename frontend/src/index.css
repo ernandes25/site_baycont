@@ -273,3 +273,13 @@ main { overflow-x: clip; } /* o que entra pelos lados não cria rolagem lateral 
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
 }
+
+/* Faixa que leva ao site do Sistema Bay (baysoftware.com.br) */
+.faixa-sistema-bay { display: flex; align-items: center; gap: 18px; max-width: 860px; margin: 48px auto 0; padding: 18px 22px; border: 1px solid var(--linha); border-radius: var(--raio); background: var(--fundo-claro); transition: border-color .2s, box-shadow .2s; }
+.faixa-sistema-bay img { flex: none; border-radius: 22%; }
+.faixa-sistema-bay span { flex: 1; color: var(--texto-suave); font-size: .95rem; }
+.faixa-sistema-bay strong { display: block; color: var(--marinho); }
+.faixa-sistema-bay em { flex: none; font-style: normal; font-weight: 600; color: var(--azul); }
+.faixa-sistema-bay:hover { border-color: var(--azul); box-shadow: var(--sombra); }
+.rodape-autor a:hover { color: #fff; text-decoration: underline; }
+@media (max-width: 640px) { .faixa-sistema-bay { flex-wrap: wrap; } .faixa-sistema-bay em { width: 100%; } }
