@@ -27,8 +27,8 @@ const Diferenciais = () => (
       <a className="faixa-sistema-bay" href="https://baysoftware.com.br" target="_blank" rel="noopener noreferrer">
         <img src="/assets/logo-sistema-bay.svg" alt="" width="44" height="44" />
         <span>
-          <strong>Tecnologia própria</strong>
-          A Baycont criou o Sistema Bay, que organiza as tarefas do escritório e emite as notas fiscais.
+          <strong>Tecnologia que usamos</strong>
+          A Baycont trabalha com o Sistema Bay, criado pela Bay Software, que organiza as tarefas do escritório e emite as notas fiscais.
         </span>
         <em>Conheça o Sistema Bay →</em>
       </a>
